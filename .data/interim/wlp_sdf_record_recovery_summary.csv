@@ -1,0 +1,3 @@
+structure_dimension,expected_records_from_terminators,records_returned_by_supplier,count_difference
+2D,7398,7398,0
+3D,5962,5962,0

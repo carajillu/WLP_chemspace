@@ -1,0 +1,20 @@
+structure_dimension,sanitisation_error,n_records
+2D,"AtomValenceException: Explicit valence for atom # 16 P, 6, is greater than permitted",3
+2D,"AtomValenceException: Explicit valence for atom # 2 S, 7, is greater than permitted",3
+2D,"AtomValenceException: Explicit valence for atom # 50 S, 7, is greater than permitted",2
+2D,"AtomValenceException: Explicit valence for atom # 70 N, 4, is greater than permitted",2
+2D,"AtomValenceException: Explicit valence for atom # 100 P, 6, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 30 C, 5, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 31 O, 3, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 32 C, 5, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 33 N, 4, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 4 S, 7, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 40 C, 5, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 5 S, 7, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 51 O, 3, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 58 N, 4, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 67 N, 4, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 70 O, 3, is greater than permitted",1
+2D,"AtomValenceException: Explicit valence for atom # 98 O, 3, is greater than permitted",1
+3D,"AtomValenceException: Explicit valence for atom # 16 P, 6, is greater than permitted",3
+3D,"AtomValenceException: Explicit valence for atom # 100 P, 6, is greater than permitted",1

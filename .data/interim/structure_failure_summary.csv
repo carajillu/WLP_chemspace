@@ -1,0 +1,7 @@
+,value
+records_with_linker_failure,10
+unique_failed_linker_smiles,7
+records_with_payload_failure,19
+unique_failed_payload_smiles,6
+records_with_any_structure_failure,29
+records_with_both_failures,0

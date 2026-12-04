@@ -1,0 +1,6 @@
+,value
+adc_entries_total,13080
+adc_entries_with_payload_smiles,6941
+adc_entries_passing_payload_checks,6922
+adc_entries_containing_failed_payloads,19
+adc_entries_without_payload_smiles,6139

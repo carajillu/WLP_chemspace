@@ -1,0 +1,3 @@
+structure_dimension,n_records,n_parse_success,n_parse_failed,n_sanitise_success,n_sanitise_failed,n_records_with_dummy_atoms,n_disconnected_records
+2D,7398,7398,0,7375,23,830,1085
+3D,5962,5962,0,5958,4,0,459

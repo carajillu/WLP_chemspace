@@ -1,0 +1,6 @@
+failure_in_both,primary_error_element,primary_reported_valence,n_adc_entries,first_review_order,last_review_order
+True,P,6,4,1,4
+False,S,7,7,5,11
+False,N,4,5,12,16
+False,O,3,4,17,20
+False,C,5,3,21,23

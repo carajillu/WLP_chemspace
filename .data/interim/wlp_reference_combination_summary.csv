@@ -1,0 +1,5 @@
+wlp_2d_reference_present,wlp_3d_reference_present,n_adc_entries
+True,True,5962
+True,False,145
+False,True,1
+False,False,6972

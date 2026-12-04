@@ -1,0 +1,2 @@
+adc_id,record_uid,sdf_path,file_size_bytes,file_read_success,n_sdf_terminators,file_error
+DRG0KTRRL,ADCdb_2026-08-27:DRG0KTRRL,/Users/jclarknicholas/github/adcdb_scraper/adcdb_scraper/data/ADCdb_files/adc/ADC_3D/DRG0KTRRL.sdf,0,True,0,

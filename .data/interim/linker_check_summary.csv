@@ -1,0 +1,6 @@
+,value
+adc_entries_total,13080
+adc_entries_with_linker_smiles,5481
+adc_entries_passing_linker_checks,5471
+adc_entries_containing_failed_linkers,10
+adc_entries_without_linker_smiles,7599

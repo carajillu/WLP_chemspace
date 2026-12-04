@@ -1,0 +1,1 @@
+source_snapshot,record_uid,source_row_index,adc_id,adc_name,adc_wlp_2d,adc_wlp_3d,linker_id,payload_id,wlp_2d_reference_present,wlp_3d_reference_present,any_wlp_reference_present,both_wlp_references_present,wlp_2d_file_exists,wlp_3d_file_exists

@@ -1,0 +1,6 @@
+,value
+unique_adc_entries_with_failure,23
+adc_entries_with_2d_failure,23
+adc_entries_with_3d_failure,4
+adc_entries_with_failure_in_both,4
+adc_entries_with_matching_element_and_valence,4

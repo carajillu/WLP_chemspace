@@ -1,0 +1,7 @@
+structure_dimension,error_element,reported_valence,n_failed_records,n_adc_entries
+2D,S,7,7,7
+2D,N,4,5,5
+2D,O,3,4,4
+2D,P,6,4,4
+2D,C,5,3,3
+3D,P,6,4,4
